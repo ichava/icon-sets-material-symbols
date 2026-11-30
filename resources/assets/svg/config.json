@@ -12,7 +12,7 @@
       "google"
     ],
     "version": "0.1.0",
-    "upstream_version": "0.48.3",
+    "upstream_version": "0.49.0",
     "type": "multi",
     "kind": "icon",
     "license": "MIT (code) / Apache-2.0 (icons)"
@@ -126,7 +126,7 @@
       "_ref": "v0.48.3",
       "_repository": "https://github.com/marella/material-symbols"
     },
-    "current_version": "0.48.3",
+    "current_version": "0.49.0",
     "version_check_url": "https://registry.npmjs.org/@material-symbols/svg-400/latest",
     "license": "Apache-2.0",
     "update_command": {
