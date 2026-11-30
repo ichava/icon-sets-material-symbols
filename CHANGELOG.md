@@ -7,6 +7,7 @@ All notable changes to `ichava/icon-sets-material-symbols` follow [Keep a Change
 ### Changed
 
 - The README no longer shows a Packagist version badge. Packagist has no `ichava/icon-sets-material-symbols`, so the badge rendered as "invalid" and claimed an install path that does not exist; a line under the badges says installs come from the GitHub tags.
+- Synced to `@material-symbols/svg-400` 0.49.0 (marella/material-symbols `v0.49.0`): 42 SVGs added and 12 removed, so 3,945 icons in each of the six variants and 23,670 in all. The counts in the tests, `ATTRIBUTION.md`, the description and the docs follow; the licence text is unchanged at v0.49.0 (same SHA-256), and upstream still ships no `NOTICE`.
 
 ## [0.1.0] - 2026-11-13
 

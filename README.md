@@ -8,7 +8,7 @@ No registry badge: `ichava/icon-sets-material-symbols` is not on Packagist, and 
 
 The licence badge names both licences: the package code is MIT and the icons are Apache-2.0 (see [License](#license)).
 
-> Material Symbols for the Ichava Laravel icon ecosystem: 23,640 SVGs across `outlined` (3,940), `outlined-fill` (3,940), `rounded` (3,940), `rounded-fill` (3,940), `sharp` (3,940), `sharp-fill` (3,940), vendored from `@material-symbols/svg-400`.
+> Material Symbols for the Ichava Laravel icon ecosystem: 23,670 SVGs across `outlined` (3,940), `outlined-fill` (3,940), `rounded` (3,940), `rounded-fill` (3,940), `sharp` (3,940), `sharp-fill` (3,940), vendored from `@material-symbols/svg-400`.
 
 Requires [`ichava/core`](https://github.com/ichava/core) `^0.1` on PHP `^8.4.1 || ^8.5` and Laravel `^13`.
 

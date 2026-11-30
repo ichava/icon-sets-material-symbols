@@ -13,7 +13,7 @@ Simtabi LLC packages and redistributes the icons. It did not draw them and claim
 
 - **Project**: [Material Symbols](https://fonts.google.com/icons), source [github.com/marella/material-symbols](https://github.com/marella/material-symbols)
 - **Author**: Google LLC (artwork) and the material-symbols contributors (packaging)
-- **Vendored version**: 0.48.3 of `@material-symbols/svg-400` (`upstream.current_version` in `resources/assets/svg/config.json`), upstream ref `v0.48.3`
+- **Vendored version**: 0.49.0 of `@material-symbols/svg-400` (`upstream.current_version` in `resources/assets/svg/config.json`), upstream ref `v0.49.0`
 - **Licence**: Apache-2.0, SHA-256 `cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30`, recorded as `license.sha256` in `config.json`
 
 The Apache License 2.0 lets you use, modify and redistribute the icons, on conditions: a copy of the licence goes with every copy, modified files say they were modified, and any NOTICE file upstream ships is carried along. This file and the licence text at [`resources/assets/svg/licenses/material-symbols/LICENSE`](resources/assets/svg/licenses/material-symbols/LICENSE) ship in the package so those conditions hold wherever the package goes. If you copy the SVGs out of the package, copy this notice with them.
@@ -26,7 +26,7 @@ The licence asks that modified files say so (Apache-2.0 section 4(b)). Simtabi L
 - files were renamed and moved into one directory per variant;
 - only part of the upstream set is included (below).
 
-The same statement ships as [`resources/assets/svg/NOTICE`](resources/assets/svg/NOTICE). Upstream ships no `NOTICE` file at this version (checked 2026-11-04: marella/material-symbols@v0.48.3/NOTICE (404); google/material-design-icons@master/NOTICE (404)), so there is no upstream notice to carry. It sits outside `licenses/material-symbols/`, which icon-sets-sync replaces with upstream's own licence files on every sync.
+The same statement ships as [`resources/assets/svg/NOTICE`](resources/assets/svg/NOTICE). Upstream ships no `NOTICE` file at this version (checked 2026-11-30: marella/material-symbols@v0.49.0/NOTICE (404); google/material-design-icons@master/NOTICE (404)), so there is no upstream notice to carry. It sits outside `licenses/material-symbols/`, which icon-sets-sync replaces with upstream's own licence files on every sync.
 
 ### What is included
 
@@ -34,14 +34,14 @@ Weight 400 only, in all three styles, filled and unfilled. The other six weights
 
 | Variant | Icons | Style |
 |---|---:|---|
-| `outlined` | 3,940 | Outlined style, weight 400, unfilled |
-| `outlined-fill` | 3,940 | Outlined style, weight 400, filled |
-| `rounded` | 3,940 | Rounded style, weight 400, unfilled |
-| `rounded-fill` | 3,940 | Rounded style, weight 400, filled |
-| `sharp` | 3,940 | Sharp style, weight 400, unfilled |
-| `sharp-fill` | 3,940 | Sharp style, weight 400, filled |
+| `outlined` | 3,945 | Outlined style, weight 400, unfilled |
+| `outlined-fill` | 3,945 | Outlined style, weight 400, filled |
+| `rounded` | 3,945 | Rounded style, weight 400, unfilled |
+| `rounded-fill` | 3,945 | Rounded style, weight 400, filled |
+| `sharp` | 3,945 | Sharp style, weight 400, unfilled |
+| `sharp-fill` | 3,945 | Sharp style, weight 400, filled |
 
-The upstream licence, verbatim from `LICENSE` at `v0.48.3`:
+The upstream licence, verbatim from `LICENSE` at `v0.49.0`:
 
 ```text
 

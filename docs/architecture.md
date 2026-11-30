@@ -4,7 +4,7 @@
 
 ## What it ships
 
-23,640 SVGs, addressed by variants -- see [Variants](variants.md). Counted from the tracked
+23,670 SVGs, addressed by variants -- see [Variants](variants.md). Counted from the tracked
 files rather than quoted from prose:
 
 ```bash
@@ -39,7 +39,7 @@ fails if any of that changes.
 
 ## Upstream
 
-Its upstream is the `@material-symbols/svg-400` npm package (marella/material-symbols `v0.48.3`), which republishes the SVGs of google/material-design-icons. The version these SVGs came from is recorded in
+Its upstream is the `@material-symbols/svg-400` npm package (marella/material-symbols `v0.49.0`), which republishes the SVGs of google/material-design-icons. The version these SVGs came from is recorded in
 `resources/assets/svg/config.json` under `upstream.current_version`, and the licence text's SHA-256
 under `license.sha256`, rather than written out here, so the two cannot drift.
 
