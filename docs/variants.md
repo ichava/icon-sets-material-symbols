@@ -2,16 +2,16 @@
 
 *Reference.* The 6 variants of `ichava/icon-sets-material-symbols`, and how to address them.
 
-`ichava/icon-sets-material-symbols` ships **23,640 icons across 6 variants**. Each variant is a folder under `resources/assets/svg/files/`, and core files every icon under its folder, so the variant is the first segment of the icon path.
+`ichava/icon-sets-material-symbols` ships **23,670 icons across 6 variants**. Each variant is a folder under `resources/assets/svg/files/`, and core files every icon under its folder, so the variant is the first segment of the icon path.
 
 | Variant | Path | Icons | Style |
 |---|---|---:|---|
-| `outlined` | `outlined/<name>` | 3,940 | Outlined style, weight 400, unfilled |
-| `outlined-fill` | `outlined-fill/<name>` | 3,940 | Outlined style, weight 400, filled |
-| `rounded` | `rounded/<name>` | 3,940 | Rounded style, weight 400, unfilled |
-| `rounded-fill` | `rounded-fill/<name>` | 3,940 | Rounded style, weight 400, filled |
-| `sharp` | `sharp/<name>` | 3,940 | Sharp style, weight 400, unfilled |
-| `sharp-fill` | `sharp-fill/<name>` | 3,940 | Sharp style, weight 400, filled |
+| `outlined` | `outlined/<name>` | 3,945 | Outlined style, weight 400, unfilled |
+| `outlined-fill` | `outlined-fill/<name>` | 3,945 | Outlined style, weight 400, filled |
+| `rounded` | `rounded/<name>` | 3,945 | Rounded style, weight 400, unfilled |
+| `rounded-fill` | `rounded-fill/<name>` | 3,945 | Rounded style, weight 400, filled |
+| `sharp` | `sharp/<name>` | 3,945 | Sharp style, weight 400, unfilled |
+| `sharp-fill` | `sharp-fill/<name>` | 3,945 | Sharp style, weight 400, filled |
 
 The default variant is `outlined`. Always include the variant in the icon path: `ichava/icon-sets-material-symbols::outlined/home`.
 

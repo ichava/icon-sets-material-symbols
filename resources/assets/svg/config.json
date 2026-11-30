@@ -3,7 +3,7 @@
   "package": {
     "name": "ichava/icon-sets-material-symbols",
     "title": "Material Symbols",
-    "description": "Google's Material Symbols at weight 400: 3,940 icons in outlined, rounded and sharp, each unfilled and filled.",
+    "description": "Google's Material Symbols at weight 400: 3,945 icons in outlined, rounded and sharp, each unfilled and filled.",
     "keywords": [
       "icons",
       "svg",
@@ -114,16 +114,16 @@
   "license": {
     "spdx": "Apache-2.0",
     "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-    "checked_at": "2026-11-04",
+    "checked_at": "2026-11-30",
     "file": "resources/assets/svg/licenses/material-symbols/LICENSE",
-    "source": "https://github.com/marella/material-symbols/blob/v0.48.3/LICENSE",
+    "source": "https://github.com/marella/material-symbols/blob/v0.49.0/LICENSE",
     "notice": "resources/assets/svg/NOTICE"
   },
   "upstream": {
     "source": {
       "type": "npm",
       "package": "@material-symbols/svg-400",
-      "_ref": "v0.48.3",
+      "_ref": "v0.49.0",
       "_repository": "https://github.com/marella/material-symbols"
     },
     "current_version": "0.49.0",
